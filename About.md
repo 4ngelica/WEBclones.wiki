@@ -1,0 +1,1 @@
+This is the first practical project that I have made in the Facebook Frontend Course. The objective of it is to implement and deploy the template in HTML + CSS by using the material provided.
